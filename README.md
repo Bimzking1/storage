@@ -1,4 +1,7 @@
 # Cold Storage
+
+Deployment: https://cold-storage-snowy.vercel.app/
+
 ### 1. Cara Running
 - Buka terminal untuk jalankan dua command.
 - Command pertama adalah "npx json-server ./mock-data/db.json" untuk jalankan server db.json dan command kedua adalah "npm run dev" untuk jalankan server react.
